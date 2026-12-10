@@ -250,7 +250,7 @@ test('TC-AN09 nested LINE/package links retain CTA attribution and clear stale p
 test('TC-AN10 phone, email, internal CTA and unattributed LINE clicks produce the expected event names', () => {
   const runtime = boot();
   for (const [options, expected, location] of [
-    [{ href: 'tel:+6620169950', cta: 'contact_details' }, 'phone_click', 'contact_details'],
+    [{ href: 'tel:0615647957', cta: 'contact_details' }, 'phone_click', 'contact_details'],
     [{ href: 'mailto:conradtime.time@gmail.com', cta: 'contact_details' }, 'email_click', 'contact_details'],
     [{ href: '#contact', cta: 'hero' }, 'cta_click', 'hero'],
     [{ href: 'https://line.me/ti/p/~@ConradExpress', cta: null }, 'line_click', 'unknown'],

@@ -124,7 +124,7 @@ LEAD FLOW
 | Payload | name, phone, type, message, language, pageUrl, submittedAt, userAgent |
 | States | `idle → submitting → success/error` (success reset form + แสดงข้อความยืนยันค้างไว้จนรีเฟรชหน้าเว็บ) |
 | Success msg | "รับคำขอแล้ว จะติดต่อกลับใน 2 ชม." (bilingual) |
-| Contact details | LINE OA `@ConradExpress`, email, phone `+66 2 016 9950` |
+| Contact details | LINE OA `@ConradExpress`, email, phone `061-5647957` |
 
 ### 6.2 Backend Receiver (`integrations/google-sheets-contact.gs`)
 | ฟังก์ชัน | เงื่อนไข |

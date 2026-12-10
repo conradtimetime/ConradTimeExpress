@@ -124,7 +124,7 @@ const COPY = {
       links: ['Privacy Policy', 'Terms of Service', 'Compensation Policy'],
       copy: '© 2026 Conrad Express. A Conrad Time Company.',
       line: '@ConradExpress',
-      tel: '+66 2 016 9950',
+      tel: '061-5647957',
     },
     consent: {
       title: 'Cookies & Privacy',
@@ -272,7 +272,7 @@ const COPY = {
       links: ['นโยบายความเป็นส่วนตัว', 'ข้อกำหนดการใช้บริการ', 'นโยบายชดเชยสินค้า'],
       copy: '© 2026 Conrad Express บริษัทในเครือ Conrad Time',
       line: '@ConradExpress',
-      tel: '+66 2 016 9950',
+      tel: '061-5647957',
     },
     consent: {
       title: 'คุกกี้และความเป็นส่วนตัว',
