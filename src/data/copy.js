@@ -124,7 +124,7 @@ const COPY = {
       links: ['Privacy Policy', 'Terms of Service', 'Compensation Policy'],
       copy: '© 2026 Conrad Express. A Conrad Time Company.',
       line: '@ConradExpress',
-      tel: '061-5647957',
+      tel: '061-564-7957',
     },
     consent: {
       title: 'Cookies & Privacy',
@@ -154,7 +154,7 @@ const COPY = {
     nav: { services: 'บริการ', about: 'เกี่ยวกับเรา', process: 'ขั้นตอน', packages: 'แพ็กเกจ', contact: 'ติดต่อ', cta: 'จองการใช้บริการ' },
     hero: {
       eyebrow: 'Conrad Time · ก่อตั้ง 2016',
-      title: 'คอนราด เอ็กเพรส\nบริการแมสเซ็นเจอร์มูลค่าสูงพรีเมี่ยม\nทั่วไทยภายในหนึ่งวัน',
+      title: 'คอนราด เอ็กเพรส\nบริการแมสเซ็นเจอร์\nส่งของมูลค่าสูงพรีเมี่ยม\nทั่วไทยภายในหนึ่งวัน',
       sub: '',
       cta1: 'จองการใช้บริการ',
       cta2: 'เรียนรู้เพิ่มเติม',
@@ -272,7 +272,7 @@ const COPY = {
       links: ['นโยบายความเป็นส่วนตัว', 'ข้อกำหนดการใช้บริการ', 'นโยบายชดเชยสินค้า'],
       copy: '© 2026 Conrad Express บริษัทในเครือ Conrad Time',
       line: '@ConradExpress',
-      tel: '061-5647957',
+      tel: '061-564-7957',
     },
     consent: {
       title: 'คุกกี้และความเป็นส่วนตัว',
