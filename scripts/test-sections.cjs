@@ -372,7 +372,7 @@ test('TC-FL02: floating contact labels change language, tracking falls back to L
   }
   floating.setLanguage('th');
   assert.equal(floating.find(byClass('fabx-main')).props['aria-label'], 'ติดต่อเรา');
-  assert.equal(floating.find(node => node.props['data-cta'] === 'floating_track').props.title, 'ติดตามสถานะการขนส่ง');
+  assert.equal(floating.find(node => node.props['data-cta'] === 'floating_track').props.title, 'ติดตามสถานะงานแมสเซ็นเจอร์');
   floating.fire(floating.find(node => node.props['aria-label'] === 'Back to top'));
   assert.equal(floating.calls.scroll.length, 1);
   assert.equal(floating.calls.scroll[0].top, 0);

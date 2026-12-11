@@ -58,10 +58,18 @@ function Hero({ c, gold, navy, layout }) {
           max-width:none;
           white-space:pre !important;
         }
+        #hero .hero-title-marketing:lang(th){
+          white-space:pre-line !important;
+        }
         @media (max-width:1024px){
           #hero .hero-title-marketing{
             font-size:clamp(34px, 5.2vw, 52px) !important;
             width:min(760px, calc(100vw - 120px));
+          }
+        }
+        @media (min-width:768px){
+          #hero .hero-title-marketing:lang(th){
+            width:min(970px, calc(100vw - 120px));
           }
         }
         @media (max-width:767px){
@@ -87,6 +95,11 @@ function Hero({ c, gold, navy, layout }) {
           .hero-price-unit{
             font-size:11.5px !important;
             padding-bottom:8px !important;
+          }
+        }
+        @media (max-width:360px){
+          #hero .hero-title-marketing:lang(th){
+            font-size:clamp(26px, 8.2vw, 30px) !important;
           }
         }
         .hero-price-card::before{

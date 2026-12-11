@@ -4,7 +4,7 @@
 
   const LABELS = {
     en: { line: 'Chat on LINE', track: 'Track Shipment', menu: 'Contact us' },
-    th: { line: 'แชทผ่าน LINE', track: 'ติดตามสถานะการขนส่ง', menu: 'ติดต่อเรา' },
+    th: { line: 'แชทผ่าน LINE', track: 'ติดตามสถานะงานแมสเซ็นเจอร์', menu: 'ติดต่อเรา' },
   };
 
 /* ── FLOATING CONTACT WIDGET (expandable speed-dial) ── */
